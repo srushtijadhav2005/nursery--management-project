@@ -1,0 +1,7 @@
+
+
+Nursery Management System
+
+ is a web-based application designed to manage nursery activities efficiently. 
+It helps maintain plant details, manage customer records, track plant sales, and organize nursery operations. 
+The system aims to reduce manual work and make nursery management easier, faster, and more organized.
